@@ -1,21 +1,24 @@
-Welcome to the Fitness App wiki
+#Welcome to the Fitness App wiki
 
-This application was made using the flutter framework.
+This application was made using the Flutter framework.
 The objective of this app is to help users get fit.
 
 ##  Problem Statement –  
 
-It was observed that the overall all health of the general public was not up to the mark, 
+_It was observed that the overall all health of the general public was not up to the mark, _
 
-especially during the lockdown period. The past few years have introduced a significant change 
+_especially during the lockdown period. The past few years have introduced a significant change _
 
-in the lifestyle of most people. In some cases, it was also followed by mental stress and anxiety.
+_in the lifestyle of most people. In some cases, it was also followed by mental stress and anxiety._
 
-If left unchecked for a long time, it might turn out to be fatal for the concerned person.
+_If left unchecked for a long time, it might turn out to be fatal for the concerned person._
 
-To tackle this, we are introducing an interactive cross-platform mobile application to monitor 
+_To tackle this, we are introducing an interactive cross-platform mobile application to monitor _
 
-and improve one’s physical and mental health.
+_and improve one’s physical and mental health._
+
+***
+
 
 **Lack of guidance or tutorials**- In most of the applications they will just provide you with the 
 
